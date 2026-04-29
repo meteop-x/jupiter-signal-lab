@@ -1,0 +1,205 @@
+{
+  "source": "toptrending/5m",
+  "signals": [
+    {
+      "symbol": "PUMP",
+      "name": "Pump",
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "usdPrice": 0.0018240520488243567,
+      "priceChange24h": 3.6822056154711262,
+      "organicScore": 94.1381979764262,
+      "liquidity": 20217081.818894695,
+      "volume24h": 32783588.843189426,
+      "verification": "clean",
+      "score": 88,
+      "lane": "momentum-watch",
+      "triggerIdea": {
+        "referencePrice": 0.001824052,
+        "suggestedEntry": 0.001824052,
+        "takeProfit": 0.0019334952,
+        "stopLoss": 0.0017693305,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins",
+      "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+      "usdPrice": 0.01018825195660103,
+      "priceChange24h": 0.6206109558738473,
+      "organicScore": 95.10432922392661,
+      "liquidity": 4450352.107399339,
+      "volume24h": 24763139.67340193,
+      "verification": "clean",
+      "score": 85,
+      "lane": "research-only",
+      "triggerIdea": {
+        "referencePrice": 0.010188252,
+        "suggestedEntry": 0.010188252,
+        "takeProfit": 0.010799547,
+        "stopLoss": 0.0098826044,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "ORCA",
+      "name": "Orca",
+      "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+      "usdPrice": 1.643852546323974,
+      "priceChange24h": 15.915088749514208,
+      "organicScore": 86.81250677714515,
+      "liquidity": 704588.4176547413,
+      "volume24h": 14378466.780469226,
+      "verification": "clean",
+      "score": 84,
+      "lane": "overextended-wait",
+      "triggerIdea": {
+        "referencePrice": 1.6438525,
+        "suggestedEntry": 1.5780984,
+        "takeProfit": 1.6727844,
+        "stopLoss": 1.5307555,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "BIO",
+      "name": "BIO",
+      "mint": "bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ",
+      "usdPrice": 0.03662991874718677,
+      "priceChange24h": 29.621527953937303,
+      "organicScore": 70.78290365688997,
+      "liquidity": 105454.53298782368,
+      "volume24h": 711745.9062988535,
+      "verification": "clean",
+      "score": 74,
+      "lane": "overextended-wait",
+      "triggerIdea": {
+        "referencePrice": 0.036629919,
+        "suggestedEntry": 0.035164722,
+        "takeProfit": 0.037274605,
+        "stopLoss": 0.03410978,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "TSLAx",
+      "name": "Tesla xStock",
+      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "usdPrice": 378.1457161985088,
+      "priceChange24h": 0.013211177789900332,
+      "organicScore": 75,
+      "liquidity": 1741916.0045588575,
+      "volume24h": 1688065.0891801524,
+      "verification": "clean",
+      "score": 72,
+      "lane": "research-only",
+      "triggerIdea": {
+        "referencePrice": 378.14572,
+        "suggestedEntry": 378.14572,
+        "takeProfit": 400.83446,
+        "stopLoss": 366.80134,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "unc",
+      "name": "unc",
+      "mint": "ACtfUWtgvaXrQGNMiohTusi5jcx5RJf5zwu9aAxkpump",
+      "usdPrice": 0.004074232226160594,
+      "priceChange24h": -28.40929431163669,
+      "organicScore": 90.93735118399412,
+      "liquidity": 427305.6290265152,
+      "volume24h": 4016666.4549317686,
+      "verification": "clean",
+      "score": 70,
+      "lane": "dip-watch",
+      "triggerIdea": {
+        "referencePrice": 0.0040742322,
+        "suggestedEntry": 0.0039927476,
+        "takeProfit": 0.0042323124,
+        "stopLoss": 0.0038729652,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "KLED",
+      "name": "KLEDAI",
+      "mint": "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
+      "usdPrice": 0.014525722709073768,
+      "priceChange24h": 6.8515304098275625,
+      "organicScore": 68.64693415050576,
+      "liquidity": 391322.81885472895,
+      "volume24h": 151057.7604780944,
+      "verification": "clean",
+      "score": 68,
+      "lane": "research-only",
+      "triggerIdea": {
+        "referencePrice": 0.014525723,
+        "suggestedEntry": 0.014525723,
+        "takeProfit": 0.015397266,
+        "stopLoss": 0.014089951,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "GOBLIN",
+      "name": "Goblin Mode",
+      "mint": "6GeaDVMo9syVMzNqc2Etp9LNfDMBro7MWk1aQV7pump",
+      "usdPrice": 0.00015829799827975178,
+      "priceChange24h": 5673.075642431781,
+      "organicScore": 55.940280658896114,
+      "liquidity": 16742.072540076468,
+      "volume24h": 510525.62152868067,
+      "verification": "clean",
+      "score": 65,
+      "lane": "overextended-wait",
+      "triggerIdea": {
+        "referencePrice": 0.000158298,
+        "suggestedEntry": 0.00015196608,
+        "takeProfit": 0.00016108404,
+        "stopLoss": 0.0001474071,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "SCAM",
+      "name": "Scam Altman",
+      "mint": "6AVAUKa9uxQpruHZUinFECpXEh1usRVtzQWK8N2wpump",
+      "usdPrice": 0.0019105473086830566,
+      "priceChange24h": -72.87994848071618,
+      "organicScore": 75,
+      "liquidity": 160187.03374476032,
+      "volume24h": 45348301.662903264,
+      "verification": "clean",
+      "score": 64,
+      "lane": "research-only",
+      "triggerIdea": {
+        "referencePrice": 0.0019105473,
+        "suggestedEntry": 0.0018723364,
+        "takeProfit": 0.0019846765,
+        "stopLoss": 0.0018161663,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "BLEND",
+      "name": "Fluent",
+      "mint": "BWsnyEa1XtsNRdgPaDoA1WVUonF7BBGZTd2zc72NQsWT",
+      "usdPrice": 0.09357493715741447,
+      "priceChange24h": 1.1403877857552795,
+      "organicScore": 54.99100456440879,
+      "liquidity": 67325.86217681308,
+      "volume24h": 1257285.80859248,
+      "verification": "clean",
+      "score": 60,
+      "lane": "research-only",
+      "triggerIdea": {
+        "referencePrice": 0.093574937,
+        "suggestedEntry": 0.093574937,
+        "takeProfit": 0.099189433,
+        "stopLoss": 0.090767689,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    }
+  ]
+}

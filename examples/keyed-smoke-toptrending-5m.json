@@ -1,0 +1,205 @@
+{
+  "source": "toptrending/5m",
+  "signals": [
+    {
+      "symbol": "PUMP",
+      "name": "Pump",
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "usdPrice": 0.0019422789173826054,
+      "priceChange24h": 9.296815096472628,
+      "organicScore": 96.2619901741102,
+      "liquidity": 20715326.37437016,
+      "volume24h": 50618511.50483091,
+      "verification": "clean",
+      "score": 91,
+      "lane": "momentum-watch",
+      "triggerIdea": {
+        "referencePrice": 0.0019422789,
+        "suggestedEntry": 0.0019422789,
+        "takeProfit": 0.0020588157,
+        "stopLoss": 0.0018840105,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "Fartcoin",
+      "name": "Fartcoin",
+      "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "usdPrice": 0.21002522179316224,
+      "priceChange24h": 4.892742034424553,
+      "organicScore": 95.08922977773601,
+      "liquidity": 7029945.903947083,
+      "volume24h": 11779332.764431795,
+      "verification": "clean",
+      "score": 86,
+      "lane": "momentum-watch",
+      "triggerIdea": {
+        "referencePrice": 0.21002522,
+        "suggestedEntry": 0.21002522,
+        "takeProfit": 0.22262674,
+        "stopLoss": 0.20372447,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "RAY",
+      "name": "Raydium",
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "usdPrice": 0.7893233375114468,
+      "priceChange24h": 6.974541015231907,
+      "organicScore": 91.3582872847573,
+      "liquidity": 10033699.046928411,
+      "volume24h": 5052002.185256643,
+      "verification": "clean",
+      "score": 85,
+      "lane": "momentum-watch",
+      "triggerIdea": {
+        "referencePrice": 0.78932334,
+        "suggestedEntry": 0.78932334,
+        "takeProfit": 0.83668274,
+        "stopLoss": 0.76564364,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "Bonk",
+      "name": "Bonk",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "usdPrice": 0.000006323919714996656,
+      "priceChange24h": 1.951025862543784,
+      "organicScore": 87.21239662544849,
+      "liquidity": 3294744.801985502,
+      "volume24h": 1459852.9258709494,
+      "verification": "clean",
+      "score": 79,
+      "lane": "momentum-watch",
+      "triggerIdea": {
+        "referencePrice": 0.0000063239197,
+        "suggestedEntry": 0.0000063239197,
+        "takeProfit": 0.0000067033549,
+        "stopLoss": 0.0000061342021,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "Goblin",
+      "name": "GoblinCoin",
+      "mint": "3KHMZhpthXuiCcgfTv7vVu9PpEz64KAEURFwi6Lopump",
+      "usdPrice": 0.001404467135112724,
+      "priceChange24h": 7414.845170416003,
+      "organicScore": 77.8076952689015,
+      "liquidity": 80220.11903849083,
+      "volume24h": 2191166.016071,
+      "verification": "clean",
+      "score": 78,
+      "lane": "overextended-wait",
+      "triggerIdea": {
+        "referencePrice": 0.0014044671,
+        "suggestedEntry": 0.0013482884,
+        "takeProfit": 0.0014291858,
+        "stopLoss": 0.0013078398,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "MET",
+      "name": "Meteora",
+      "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+      "usdPrice": 0.15876208889916213,
+      "priceChange24h": 2.604214870422444,
+      "organicScore": 72.56706530413777,
+      "liquidity": 1769681.9345752636,
+      "volume24h": 884617.1050931631,
+      "verification": "clean",
+      "score": 72,
+      "lane": "momentum-watch",
+      "triggerIdea": {
+        "referencePrice": 0.15876209,
+        "suggestedEntry": 0.15876209,
+        "takeProfit": 0.16828781,
+        "stopLoss": 0.15399923,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "AVICI",
+      "name": "Avici",
+      "mint": "BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta",
+      "usdPrice": 0.661588606021746,
+      "priceChange24h": 7.019190642316698,
+      "organicScore": 70.43917236046782,
+      "liquidity": 1145350.3316079094,
+      "volume24h": 310290.1054896142,
+      "verification": "clean",
+      "score": 71,
+      "lane": "momentum-watch",
+      "triggerIdea": {
+        "referencePrice": 0.66158861,
+        "suggestedEntry": 0.66158861,
+        "takeProfit": 0.70128392,
+        "stopLoss": 0.64174095,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "arc",
+      "name": "AI Rig Complex",
+      "mint": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+      "usdPrice": 0.0685662053312409,
+      "priceChange24h": -8.252833854677274,
+      "organicScore": 74.08561041576287,
+      "liquidity": 4278774.040712422,
+      "volume24h": 2429571.6252514264,
+      "verification": "clean",
+      "score": 70,
+      "lane": "dip-watch",
+      "triggerIdea": {
+        "referencePrice": 0.068566205,
+        "suggestedEntry": 0.067194881,
+        "takeProfit": 0.071226574,
+        "stopLoss": 0.065179035,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "TSUGAI",
+      "name": "TSUGAI INU",
+      "mint": "DauQPNZyWTDi7Bh3u9vc66Dn7ygbDDBky1Kq2HFCpump",
+      "usdPrice": 0.00028720451401108304,
+      "priceChange24h": 5120.184746683429,
+      "organicScore": 53.93673037180536,
+      "liquidity": 21638.07740958549,
+      "volume24h": 691487.0937570578,
+      "verification": "clean",
+      "score": 65,
+      "lane": "overextended-wait",
+      "triggerIdea": {
+        "referencePrice": 0.00028720451,
+        "suggestedEntry": 0.00027571633,
+        "takeProfit": 0.00029225931,
+        "stopLoss": 0.00026744484,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    },
+    {
+      "symbol": "GOBLIN",
+      "name": "Goblinmode",
+      "mint": "2Ku7NnBci7sMSLRYV6xpESJFYmg9FTizpX2wTqXopump",
+      "usdPrice": 0.000024927764606712946,
+      "priceChange24h": 585.7402811107063,
+      "organicScore": 0,
+      "liquidity": 8355.04354165453,
+      "volume24h": 53290.98320327392,
+      "verification": "clean",
+      "score": 38,
+      "lane": "ignore",
+      "triggerIdea": {
+        "referencePrice": 0.000024927765,
+        "suggestedEntry": 0.000023930654,
+        "takeProfit": 0.000025366493,
+        "stopLoss": 0.000023212734,
+        "note": "Human review required before any Trigger/Swap execution."
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Jupiter Signal Lab</title>
+  <desc id="desc">A clean project graphic for a read-only Jupiter API research CLI.</desc>
+  <rect width="1200" height="675" fill="#0b1020"/>
+  <rect x="64" y="64" width="1072" height="547" rx="32" fill="#101827" stroke="#2dd4bf" stroke-width="4"/>
+  <circle cx="268" cy="338" r="118" fill="#f59e0b"/>
+  <circle cx="268" cy="338" r="80" fill="#0b1020"/>
+  <circle cx="268" cy="338" r="28" fill="#2dd4bf"/>
+  <path d="M392 338h116l52-74 72 148 58-86h142" fill="none" stroke="#2dd4bf" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M424 246h444M424 430h308" fill="none" stroke="#334155" stroke-width="14" stroke-linecap="round"/>
+  <text x="424" y="332" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700">Jupiter Signal Lab</text>
+  <text x="424" y="386" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="30">Read-only token research lanes for AI agents</text>
+  <text x="424" y="500" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="24">Tokens V2 + Price V3 | No wallet | No transactions</text>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "name": "jupiter-signal-lab",
+  "version": "0.1.0",
+  "description": "AI-ready Jupiter API signal lab that combines token trust signals with price momentum.",
+  "type": "module",
+  "bin": {
+    "jup-signal-lab": "bin/jup-signal-lab.js"
+  },
+  "scripts": {
+    "start": "node bin/jup-signal-lab.js",
+    "test": "node --test",
+    "validate": "node scripts/validate-release.js"
+  },
+  "keywords": [
+    "jupiter",
+    "solana",
+    "defi",
+    "tokens",
+    "price"
+  ],
+  "license": "MIT"
+}
